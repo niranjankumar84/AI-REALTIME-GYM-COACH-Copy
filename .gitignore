@@ -1,0 +1,44 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.pytest_cache/
+.DS_Store
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+backups/
+*.bak
+
+# Tutorial metadata
+tutorial-info/
+
+# Editor settings
+.vscode/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# macOS
+.DS_Store
